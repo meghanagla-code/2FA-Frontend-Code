@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://code.jquery.com/jquery-4.1.0.min.js"></script>
+</head>
+<body>
+    <h1 id="headone">Hello Everyone!</h1>
+    <h2 class="headtwo">Welcome to our website</h2>
+    <p>Ok, Bye!</p>
+    <!-- <button id="btn">Click here to Change</button> -->
+     <!-- <button id="hidebtn">Hide</button>
+     <button id="showbtn">Show</button> -->
+    <script>
+        // document.getElementById("headone").innerHTML = "Hello Students"
+        $(document).ready(function(){
+            // $("#headone").html("Hello Students");
+            // $("#btn").click(function(){
+            //     $("#headone").html("Hello Students");
+            // })
+            // $("#hidebtn").click(function(){
+            //     $("#headone").hide();
+            // })
+            // $("#showbtn").click(function(){
+            //     $("#headone").show();
+            // })
+            $("#headone").css({
+                "color": "red",
+                "background-color": "yellow",
+                "font-size": "50px",
+                "border":"2px solid green"
+            })
+            $(".headtwo").css("color", "blue")
+            $("p").css("color","green");
+            // $("*").css("background-color","orange")
+        })
+// $("selector").action
+    </script>
+</body>
+</html>
